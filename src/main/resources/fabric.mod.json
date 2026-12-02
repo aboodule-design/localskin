@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "localskin",
+  "version": "${version}",
+  "name": "Local Skin Changer",
+  "description": "Client-side, fully offline skin changer. Pick a local PNG, choose Classic/Slim, preview it in the main and pause menus, and remember it per world.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.localskin.LocalSkinClient"]
+  },
+  "mixins": ["localskin.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
